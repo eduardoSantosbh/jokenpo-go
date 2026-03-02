@@ -1,0 +1,44 @@
+# Binários e build
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Output do go build/test
+*.test
+*.out
+coverage.out
+coverage.html
+
+# Dependências
+/vendor/
+
+# IDE e editores
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Variáveis de ambiente (não versionar secrets)
+.env
+.env.local
+.env.*.local
+
+# Logs locais
+*.log
+logs/
+
+# Temporários
+tmp/
+temp/
+*.tmp
